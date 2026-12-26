@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RIN CHESS</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>RIN CHESS</h1>
+<select id="mode" aria-label="Mode"><option value="ai">Lawan komputer</option><option value="pvp">2 pemain</option><option value="cvc">Komputer vs komputer</option></select>
+<select id="side" aria-label="Warna"><option value="w">Saya putih</option><option value="b">Saya hitam</option></select>
+<select id="level" aria-label="Level"><option value="0,1">Beginner</option><option value="3,4">Easy</option><option value="7,7">Medium</option><option value="12,10">Hard</option><option value="16,13">Expert</option><option value="20,16">Grandmaster</option></select>
+<select id="time" aria-label="Waktu"><option value="0,0">Tanpa batas</option><option value="1,0">1+0</option><option value="1,1">1+1</option><option value="3,0">3+0</option><option value="3,2">3+2</option><option value="5,0">5+0</option><option value="10,0">10+0</option><option value="15,10">15+10</option></select>
+<button data-a="new">Game baru</button></header>
+<main>
+<section><div class="clock" id="ct"></div>
+<div id="wrap"><div id="bar" title="Evaluasi"><i></i></div><div id="area"><div id="board"></div><svg id="arrow" viewBox="0 0 8 8"></svg></div></div>
+<div class="clock" id="cb"></div></section>
+<aside><p id="status" role="status"></p><p id="coach"></p>
+<div class="row"><button data-a="hint">Hint</button><button data-a="best">Langkah terbaik</button><button data-a="auto">Mainkan terbaik</button></div>
+<div class="row"><button data-a="undo">Undo</button><button data-a="redo">Redo</button><button data-a="flip">Balik papan</button><button data-a="draw">Tawarkan remis</button><button data-a="resign">Menyerah</button></div>
+<ol id="moves"></ol>
+<textarea id="io" rows="4" placeholder="Tempel FEN atau PGN di sini"></textarea>
+<div class="row"><button data-a="load">Muat</button><button data-a="fen">Tulis FEN</button><button data-a="pgn">Tulis PGN</button></div></aside></main>
+<dialog id="promo"><p>Promosi jadi apa?</p><button value="q">Menteri</button><button value="r">Benteng</button><button value="b">Gajah</button><button value="n">Kuda</button></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="script.js"></script></body></html>
